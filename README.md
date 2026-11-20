@@ -29,6 +29,9 @@ Several live project websites publish a Rushad B. credit. Aprajita Toor's footer
 - [How to brief a fashion ecommerce website](https://rushadbhagwagar.com/insights/fashion-website-brief/)
 - [Shopify or WooCommerce for a fashion brand?](https://rushadbhagwagar.com/insights/shopify-or-woocommerce/)
 
+- [How to review a fashion product page before launch](https://rushadbhagwagar.com/insights/fashion-product-page-review/)
+- [What a WooCommerce maintenance handover should include](https://rushadbhagwagar.com/insights/woocommerce-maintenance-handover/)
+
 ## Contact
 
 For a new website, a refresh, custom functionality or ongoing support: **[rushad.work@gmail.com](mailto:rushad.work@gmail.com)**.
