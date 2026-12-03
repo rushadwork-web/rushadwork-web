@@ -43,3 +43,9 @@ Several live project websites publish a Rushad B. credit. Aprajita Toor's footer
 For a new website, a refresh, custom functionality or ongoing support: **[rushad.work@gmail.com](mailto:rushad.work@gmail.com)**.
 
 Based in Mumbai; working with brands in India and internationally. Scope, availability and pricing are agreed for each project.
+
+## Shipping Rules Lab
+
+A new independent, Codex-assisted ecommerce technical demonstration: a server-side shipping rules engine, validated JSON API, explainable decisions and 14 unit/API tests.
+
+[Source and run instructions](https://github.com/rushadwork-web/shipping-rules-lab) · [Interactive demo](https://rushadbhagwagar.com/labs/shipping-rules/) · [Technical case study](https://rushadbhagwagar.com/work/shipping-rules-lab/)
