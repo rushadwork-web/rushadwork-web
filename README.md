@@ -1,10 +1,16 @@
 # Rushad Bhagwagar
 
-Independent web designer and developer based in Mumbai, India, also credited on project websites as **Rushad B.**
+Independent **full-stack web developer, web designer and website strategist** based in Mumbai, India, also credited on project websites as **Rushad B.**
 
 I lead website strategy, planning, design, development and ongoing technical support. I work with WordPress, WooCommerce and Shopify, including custom Shopify apps and WordPress plugins and application functionality.
 
 [Portfolio and case studies](https://rushadbhagwagar.com/) · [About and public project credits](https://rushadbhagwagar.com/about/) · [LinkedIn](https://www.linkedin.com/in/rushad-bhagwagar-95028938a/)
+
+## Development scope
+
+Website strategy and planning; UX and visual design; front-end interfaces and back-end development; custom web applications, Shopify apps, WordPress plugins and integrations; hosting coordination, maintenance and technical support. AI-assisted development supports ideation, prototyping, coding and problem-solving, while implementation review, testing and delivery remain my responsibility.
+
+[Custom apps, back ends and plugins](https://rushadbhagwagar.com/services/custom-apps/)
 
 ## Selected website work
 
